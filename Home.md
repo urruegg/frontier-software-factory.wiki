@@ -56,13 +56,13 @@ The [root product page](https://github.com/urruegg/frontier-software-factory/blo
 and the byte-preserving file map in this wiki are subordinate to the intake
 contract and [M1 design](https://github.com/urruegg/frontier-software-factory/blob/6dfc33126b872c72c9e43862cf2e4a1fd134f19a/docs/specs/2026-12-13-m1-compatible-receiver-design.md).
 
-## Canonical source, not native Wiki publication
+## Canonical source and native Wiki mirror
 
-These seven repository pages are the canonical wiki source. They are not a
-published native GitHub Wiki. Publication to a native Wiki is a separate
-maintainer action requiring an exact source commit, adapted Wiki links,
-sidebar/footer work, page/link/anchor checks, and evidence from the remote
-rendered result.
+These seven repository pages are the canonical wiki source. This native GitHub
+Wiki is a published mirror tied to an exact repository commit, with adapted
+Wiki links, sidebar/footer navigation and verified rendered pages. Changes are
+published through the reviewed mirror process; the repository remains
+authoritative.
 
 Next: [Understand the Factory](https://github.com/urruegg/frontier-software-factory/wiki/Overview)
 
